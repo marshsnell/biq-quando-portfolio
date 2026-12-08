@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biq Quando — Full-Stack Web Development</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-row">
+      <a href="#top" class="brand">Biq Quando<span class="dot">.</span></a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span class="menu-lines" aria-hidden="true"></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="#work">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact" class="nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Full-Stack Web Development</p>
+          <h1>Engineering <span class="gradient-text">fast, modern</span> web products end to end.</h1>
+          <p class="lead">
+            I’m <strong>Biq Quando</strong>—a full-stack developer crafting responsive interfaces,
+            Python APIs, and data-driven platforms with clean architecture and sharp UI/UX.
+          </p>
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary">Explore Projects</a>
+            <a href="#contact" class="btn btn-secondary">Start a Conversation</a>
+          </div>
+        </div>
+
+        <aside class="terminal-card" aria-label="Developer profile summary">
+          <div class="terminal-bar">
+            <span class="win-dot"></span>
+            <span class="win-dot"></span>
+            <span class="win-dot"></span>
+            <span class="terminal-title">biq-quando.config.ts</span>
+          </div>
+          <pre class="terminal-code"><code><span class="kw">export const</span> developer = {
+  name: <span class="str">"Biq Quando"</span>,
+  role: <span class="str">"Full-Stack Web Developer"</span>,
+  stack: [
+    <span class="str">"React / Next.js"</span>,
+    <span class="str">"TypeScript"</span>,
+    <span class="str">"Python &amp; APIs"</span>,
+    <span class="str">"Data &amp; Analytics"</span>
+  ],
+  available: <span class="bool">true</span>
+};</code></pre>
+        </aside>
+      </div>
+    </section>
+
+    <section id="work" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">Selected Work</p>
+          <h2>Featured Projects</h2>
+          <p>Production-ready web builds pairing intuitive UI/UX with reliable backend logic.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="card">
+            <div class="card-top">
+              <span class="tag">Next.js · TypeScript</span>
+              <span class="project-num">01</span>
+            </div>
+            <h3>CommercePulse Dashboard</h3>
+            <p>
+              Real-time revenue, inventory, and customer cohort analytics platform with
+              interactive charts, role-based permissions, and instant filtering.
+            </p>
+            <div class="card-footer">
+              <a href="#contact" class="text-link">Request live demo →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <span class="tag tag-mint">Python · React</span>
+              <span class="project-num">02</span>
+            </div>
+            <h3>ServiceFlow Booking API</h3>
+            <p>
+              Full-stack scheduling and payment system powered by a RESTful Python
+              backend, automated reminders, and a mobile-first booking flow.
+            </p>
+            <div class="card-footer">
+              <a href="#contact" class="text-link">View system overview →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <span class="tag tag-indigo">UI/UX · Data Analytics</span>
+              <span class="project-num">03</span>
+            </div>
+            <h3>MetricGrid Portal</h3>
+            <p>
+              Self-service reporting workspace turning raw CSV and database exports into
+              clear KPI scorecards for operations and product teams.
+            </p>
+            <div class="card-footer">
+              <a href="#contact" class="text-link">See case details →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">Capabilities</p>
+          <h2>Technical Stack</h2>
+          <p>End-to-end tools across interface engineering, backend APIs, and data.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <span class="skill-accent">01</span>
+            <h3>HTML &amp; CSS</h3>
+            <p>Semantic HTML5, CSS Grid &amp; Flexbox, responsive layouts, and WCAG accessibility.</p>
+          </div>
+          <div class="skill-card">
+            <span class="skill-accent">02</span>
+            <h3>JavaScript / TypeScript</h3>
+            <p>Type-safe full-stack architecture, async state management, and modular code.</p>
+          </div>
+          <div class="skill-card">
+            <span class="skill-accent">03</span>
+            <h3>React / Next.js</h3>
+            <p>Reusable component systems, server-side rendering, routing, and fast load times.</p>
+          </div>
+          <div class="skill-card">
+            <span class="skill-accent">04</span>
+            <h3>Python / Backend</h3>
+            <p>REST APIs, authentication, relational databases, and automated workflows.</p>
+          </div>
+          <div class="skill-card">
+            <span class="skill-accent">05</span>
+            <h3>UI/UX Design</h3>
+            <p>Clean visual hierarchy, accessible color contrast, and intuitive user journeys.</p>
+          </div>
+          <div class="skill-card">
+            <span class="skill-accent">06</span>
+            <h3>Data &amp; Analytics</h3>
+            <p>SQL queries, data pipelines, interactive visualizations, and product KPIs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container about-layout">
+        <div>
+          <p class="section-kicker">Background</p>
+          <h2>About Biq Quando</h2>
+          <p>
+            I bridge product design and full-stack software engineering—taking concepts from
+            early wireframes to deployed, scalable web applications.
+          </p>
+          <p>
+            Whether building a React and Next.js interface, structuring a Python backend,
+            or turning raw datasets into clear dashboards, every build prioritizes speed,
+            clarity, and maintainability.
+          </p>
+        </div>
+
+        <div class="status-card">
+          <span class="status-badge">Open for New Projects</span>
+          <h3>Services &amp; Focus</h3>
+          <ul class="check-list">
+            <li>Custom business websites &amp; web apps</li>
+            <li>Full-stack SaaS MVPs &amp; internal portals</li>
+            <li>Python APIs &amp; third-party integrations</li>
+            <li>Analytics dashboards &amp; UI/UX upgrades</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="section-kicker">Get in Touch</p>
+          <h2>Let’s Build Something Cool</h2>
+          <p>
+            Have a website, web app, or data platform in mind? Send a message with your
+            project goals and timeline.
+          </p>
+
+          <div class="direct-contact">
+            <span class="direct-label">Direct Email</span>
+            <div class="email-row">
+              <a href="mailto:hello@biqquando.dev" class="email-link" id="contact-email">hello@biqquando.dev</a>
+              <button type="button" class="btn btn-secondary btn-sm" id="copy-email-btn">Copy Email</button>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="field-group">
+            <label for="sender-name">Your Name</label>
+            <input
+              type="text"
+              id="sender-name"
+              name="name"
+              placeholder="Kwame Mensah"
+              required
+            />
+          </div>
+
+          <div class="field-group">
+            <label for="sender-email">Email Address</label>
+            <input
+              type="email"
+              id="sender-email"
+              name="email"
+              placeholder="kwame@example.com"
+              required
+            />
+          </div>
+
+          <div class="field-group">
+            <label for="project-scope">Project Type</label>
+            <select id="project-scope" name="scope">
+              <option value="Full-Stack Web App">Full-Stack Web App</option>
+              <option value="React / Next.js Website">React / Next.js Website</option>
+              <option value="Python Backend & API">Python Backend &amp; API</option>
+              <option value="Analytics Dashboard & UI/UX">Analytics Dashboard &amp; UI/UX</option>
+            </select>
+          </div>
+
+          <div class="field-group">
+            <label for="project-message">Project Details</label>
+            <textarea
+              id="project-message"
+              name="message"
+              rows="4"
+              placeholder="Tell me what you want to build, your timeline, and key features..."
+              required
+            ></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </div>
+
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Filter project">
+        <button type="button" class="filter-btn is-active" data-filter="all"></button>
+        <button type="button" class="filter-btn" data-filter="nextjs"></Next.js></button>
+        <button type="button" class="filter-btn" data-filter="Python">Python</button>
+        <button type="button" class="filter-btn" data-filter="analytics">Analytics</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>© 2026 Biq Quando · Full-Stack Web Development</span>
+      <div class="footer-links">
+        <a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</body>
+</html>
